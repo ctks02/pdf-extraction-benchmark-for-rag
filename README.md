@@ -14,7 +14,7 @@ This repo benchmarks five extraction approaches on born-digital financial PDFs,
 scores them with an LLM judge across complexity tiers, and weighs quality against
 speed and install footprint. The headline result: on clean, single-column
 financial documents, the **cheapest pure-Python parser wins**, and the heavyweight
-ML parsers add 7–95× cost for *no* quality gain — and in some cases worse tables.
+ML parsers add ~29–95× cost for *no* quality gain — and in some cases worse tables.
 
 ## Parsers compared
 
@@ -70,7 +70,7 @@ why the table-focused pass matters.
 
 This is the decisive result, confirmed by manual inspection:
 
-- **pdfplumber** emits plain-text rows (`Base management fees $ 306 $ 275 11`) plus
+- **pdfplumber** emits plain-text rows (`<line-item label> $ <val> $ <val> <chg>`) plus
   `extract_tables()` output — label↔value association fully intact on both docs.
 - **pymupdf4llm** collapses the entire income statement into a few Markdown cells
   with `<br>`-joined contents — all labels in one cell, all values in another.
@@ -113,6 +113,12 @@ table-bearing financial document — its Markdown table rendering destroys
 label↔value association on these PDFs.
 
 ## How to reproduce
+
+> **Note:** the published results above were scored on a separate set of
+> born-digital filings that are not redistributed here. `inputs.json` provides
+> equivalent public SEC EDGAR documents so the methodology runs end-to-end —
+> re-running reproduces the *comparison*, not the exact scores in the tables
+> above (different source documents).
 
 The committed `results.json` (and `judge_scores*.json`, `timings_*.json`) is the
 **published run**. To re-run the methodology on public documents:
