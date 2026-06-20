@@ -1,0 +1,66 @@
+{
+  "converter_init_seconds": 28.6,
+  "aborted_too_slow": false,
+  "timings": [
+    {
+      "parser": "docling",
+      "document": "short_dividend",
+      "pages_parsed": 1,
+      "pages_total": 1,
+      "wall_clock_seconds": 15.12,
+      "seconds_per_page": 15.117,
+      "chars": 1416,
+      "error": null
+    },
+    {
+      "parser": "docling",
+      "document": "mid_debt_tender",
+      "pages_parsed": 3,
+      "pages_total": 3,
+      "wall_clock_seconds": 10.08,
+      "seconds_per_page": 3.36,
+      "chars": 23294,
+      "error": null
+    },
+    {
+      "parser": "docling",
+      "document": "mid_mgm_partnership",
+      "pages_parsed": 3,
+      "pages_total": 3,
+      "wall_clock_seconds": 4.63,
+      "seconds_per_page": 1.542,
+      "chars": 12309,
+      "error": null
+    },
+    {
+      "parser": "docling",
+      "document": "long_bytes_development_year",
+      "pages_parsed": 3,
+      "pages_total": 3,
+      "wall_clock_seconds": 4.75,
+      "seconds_per_page": 1.584,
+      "chars": 15742,
+      "error": null
+    },
+    {
+      "parser": "docling",
+      "document": "complex_q2_2021_results",
+      "pages_parsed": 10,
+      "pages_total": 12,
+      "wall_clock_seconds": 121.42,
+      "seconds_per_page": 12.142,
+      "chars": 122442,
+      "error": null
+    },
+    {
+      "parser": "docling",
+      "document": "complex_q3_2023_results",
+      "pages_parsed": 10,
+      "pages_total": 12,
+      "wall_clock_seconds": 119.77,
+      "seconds_per_page": 11.977,
+      "chars": 106812,
+      "error": null
+    }
+  ]
+}

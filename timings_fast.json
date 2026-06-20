@@ -1,0 +1,164 @@
+[
+  {
+    "parser": "pdfplumber",
+    "document": "short_dividend",
+    "pages": 1,
+    "wall_clock_seconds": 0.19,
+    "seconds_per_page": 0.185,
+    "chars": 1381,
+    "error": null
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "mid_debt_tender",
+    "pages": 3,
+    "wall_clock_seconds": 0.88,
+    "seconds_per_page": 0.295,
+    "chars": 18290,
+    "error": null
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "mid_mgm_partnership",
+    "pages": 3,
+    "wall_clock_seconds": 0.68,
+    "seconds_per_page": 0.227,
+    "chars": 12155,
+    "error": null
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "long_bytes_development_year",
+    "pages": 3,
+    "wall_clock_seconds": 0.69,
+    "seconds_per_page": 0.23,
+    "chars": 15086,
+    "error": null
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "complex_q2_2021_results",
+    "pages": 12,
+    "wall_clock_seconds": 4.0,
+    "seconds_per_page": 0.333,
+    "chars": 63697,
+    "error": null
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "complex_q3_2023_results",
+    "pages": 12,
+    "wall_clock_seconds": 3.74,
+    "seconds_per_page": 0.312,
+    "chars": 60319,
+    "error": null
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "short_dividend",
+    "pages": 1,
+    "wall_clock_seconds": 8.04,
+    "seconds_per_page": 8.036,
+    "chars": 1467,
+    "error": null
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "mid_debt_tender",
+    "pages": 3,
+    "wall_clock_seconds": 2.56,
+    "seconds_per_page": 0.855,
+    "chars": 18899,
+    "error": null
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "mid_mgm_partnership",
+    "pages": 3,
+    "wall_clock_seconds": 1.07,
+    "seconds_per_page": 0.356,
+    "chars": 12427,
+    "error": null
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "long_bytes_development_year",
+    "pages": 3,
+    "wall_clock_seconds": 1.99,
+    "seconds_per_page": 0.663,
+    "chars": 15588,
+    "error": null
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "complex_q2_2021_results",
+    "pages": 12,
+    "wall_clock_seconds": 12.81,
+    "seconds_per_page": 1.068,
+    "chars": 69046,
+    "error": null
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "complex_q3_2023_results",
+    "pages": 12,
+    "wall_clock_seconds": 12.36,
+    "seconds_per_page": 1.03,
+    "chars": 63754,
+    "error": null
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "short_dividend",
+    "pages": 1,
+    "wall_clock_seconds": 4.53,
+    "seconds_per_page": 4.533,
+    "chars": 2913,
+    "error": null
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "mid_debt_tender",
+    "pages": 3,
+    "wall_clock_seconds": 4.13,
+    "seconds_per_page": 1.376,
+    "chars": 38352,
+    "error": null
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "mid_mgm_partnership",
+    "pages": 3,
+    "wall_clock_seconds": 2.54,
+    "seconds_per_page": 0.848,
+    "chars": 19830,
+    "error": null
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "long_bytes_development_year",
+    "pages": 3,
+    "wall_clock_seconds": 3.59,
+    "seconds_per_page": 1.198,
+    "chars": 30461,
+    "error": null
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "complex_q2_2021_results",
+    "pages": 12,
+    "wall_clock_seconds": 17.12,
+    "seconds_per_page": 1.427,
+    "chars": 75896,
+    "error": null
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "complex_q3_2023_results",
+    "pages": 12,
+    "wall_clock_seconds": 17.17,
+    "seconds_per_page": 1.431,
+    "chars": 70477,
+    "error": null
+  }
+]

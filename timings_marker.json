@@ -1,0 +1,59 @@
+{
+  "model_load_seconds": 98.95,
+  "timings": [
+    {
+      "parser": "marker",
+      "document": "short_dividend",
+      "pages": 1,
+      "wall_clock_seconds": 23.88,
+      "seconds_per_page": 23.877,
+      "chars": 2601,
+      "error": null
+    },
+    {
+      "parser": "marker",
+      "document": "mid_debt_tender",
+      "pages": 3,
+      "wall_clock_seconds": 69.51,
+      "seconds_per_page": 23.171,
+      "chars": 23672,
+      "error": null
+    },
+    {
+      "parser": "marker",
+      "document": "mid_mgm_partnership",
+      "pages": 3,
+      "wall_clock_seconds": 68.59,
+      "seconds_per_page": 22.862,
+      "chars": 16078,
+      "error": null
+    },
+    {
+      "parser": "marker",
+      "document": "long_bytes_development_year",
+      "pages": 3,
+      "wall_clock_seconds": 78.95,
+      "seconds_per_page": 26.316,
+      "chars": 19132,
+      "error": null
+    },
+    {
+      "parser": "marker",
+      "document": "complex_q2_2021_results",
+      "pages": 12,
+      "wall_clock_seconds": 305.39,
+      "seconds_per_page": 25.449,
+      "chars": 137408,
+      "error": null
+    },
+    {
+      "parser": "marker",
+      "document": "complex_q3_2023_results",
+      "pages": 12,
+      "wall_clock_seconds": 311.17,
+      "seconds_per_page": 25.931,
+      "chars": 113335,
+      "error": null
+    }
+  ]
+}

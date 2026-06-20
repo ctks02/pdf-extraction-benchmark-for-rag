@@ -1,0 +1,62 @@
+[
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "complex_q2_2021_results",
+    "table_accuracy": 2,
+    "reasoning": "Row labels and numeric values are all present and mostly recoverable, with clear association to their 2021 and 2020 column headers. However, the percent-change column values appear to have lost their row-label association and are stacked vertically rather than properly aligned, making precise row-by-row matching slightly ambiguous for those percentage figures."
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "complex_q3_2023_results",
+    "table_accuracy": 1,
+    "reasoning": "While all row labels and numeric values are present in the extraction, the table structure is severely compromised. The data appears collapsed into a single column with values stacked vertically rather than properly aligned to their corresponding row labels and column headers (2023, 2022, Percent Change), making it extremely difficult to programmatically associate specific values with their correct rows and columns without manual reconstruction."
+  },
+  {
+    "parser": "docling",
+    "document": "complex_q2_2021_results",
+    "table_accuracy": 1,
+    "reasoning": "Row labels are present and identifiable, but the column structure is severely corrupted with values misaligned across columns. The numeric values exist but their association with correct columns (quarters, years, percent-change) is largely lost due to irregular spacing and column boundary failures in the extraction."
+  },
+  {
+    "parser": "docling",
+    "document": "complex_q3_2023_results",
+    "table_accuracy": 2,
+    "reasoning": "Row labels are clearly associated with their numeric values and the three-column structure (two years of data plus percent change) is recoverable. However, there is minor formatting degradation where some alignment appears slightly off (e.g., spacing between values and labels), and the final row is truncated, affecting complete structural integrity."
+  },
+  {
+    "parser": "marker",
+    "document": "complex_q2_2021_results",
+    "table_accuracy": 1,
+    "reasoning": "Row labels are present and identifiable, but the extraction severely lacks column headers\u2014there are no visible headers for the three numeric columns, making it impossible to definitively associate values (e.g., which column is Q1 2024 vs. Q1 2023 vs. % change). The pipe-delimited structure is malformed with inconsistent spacing, and the final row is truncated, further compromising reliable value-to-column association."
+  },
+  {
+    "parser": "marker",
+    "document": "complex_q3_2023_results",
+    "table_accuracy": 2,
+    "reasoning": "Row labels and numeric values are present and largely recoverable with correct associations to their 2023, 2022, and percent-change columns. However, minor formatting issues exist (e.g., unnecessary line breaks in values like '\\$<br>306', inconsistent spacing, and the table appears truncated at 'Interest expense'), which slightly complicate automated parsing but don't fundamentally break the data structure."
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "complex_q2_2021_results",
+    "table_accuracy": 3,
+    "reasoning": "All row labels are correctly associated with their numeric values across the three columns (June 30 2021, June 30 2020, and Percent change). The hierarchical structure of revenue and expense categories is preserved, and values are accurately mapped to their corresponding line items without misalignment or merging errors."
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "complex_q3_2023_results",
+    "table_accuracy": 3,
+    "reasoning": "All row labels are correctly associated with their numeric values across the three column headers (Sept 30 2023, Sept 30 2022, and Percent Better/Worse). The hierarchical structure of revenue and expense categories is fully intact and recoverable, with footnote references properly preserved."
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "complex_q2_2021_results",
+    "table_accuracy": 2,
+    "reasoning": "Row labels and numeric values are all present and largely recoverable, with clear association to their respective columns (Q2 2021, Q2 2020, and percent change). However, the table structure shows some formatting issues where the percent-change column values are somewhat awkwardly positioned at the table's bottom, making the visual alignment slightly ambiguous, though the data itself remains accurately extractable."
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "complex_q3_2023_results",
+    "table_accuracy": 1,
+    "reasoning": "While all row labels and numeric values are present, the table structure is severely corrupted with rows misaligned and values scattered across columns without clear associations. The merging of revenue line items (306, 748, 143 appearing to correspond to Base management fees, Franchise fees, and Incentive management fees) and the collapsed formatting of subsequent rows makes it difficult to reliably map each metric to its correct quarterly values and percent-change column."
+  }
+]

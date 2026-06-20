@@ -1,0 +1,20 @@
+# Dependencies for the PDF-extraction-for-RAG benchmark.
+# Scoped to exactly what the runner/judge scripts import — not the full
+# application environment the benchmark was originally carved out of.
+#
+# Fetching inputs (bench_io.py) and building results (build_results.py) use
+# only the Python standard library.
+
+# --- Fast parsers (run_fast_parsers.py) ---
+pdfplumber>=0.11
+pymupdf4llm>=0.0.17
+pymupdf>=1.24            # pulled in by pymupdf4llm; pinned floor for the import
+camelot-py>=0.11         # table extraction (lattice/stream)
+opencv-python-headless>=4.9   # camelot's image backend (also needs Ghostscript on PATH)
+
+# --- Heavyweight / ML parsers ---
+docling>=2.0             # run_docling.py
+marker-pdf>=1.0          # run_marker.py (downloads ~1.4 GB of models on first run)
+
+# --- LLM-as-judge (run_judge.py, run_judge_tables.py) ---
+anthropic>=0.40

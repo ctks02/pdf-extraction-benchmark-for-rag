@@ -1,0 +1,30 @@
+{
+  "note": "Reproduction inputs for the PDF-extraction benchmark. The committed results.json is the original published run against a private corpus of born-digital financial press-release PDFs; those source PDFs are NOT redistributed here. To re-run the methodology on public documents, the runners fetch each URL below from SEC EDGAR to a temp file at runtime and parse it (see bench_io.py). All URLs were verified to resolve as born-digital PDFs with clean extractable text on 2026-06-20. SEC requires a descriptive User-Agent: set SEC_USER_AGENT to 'your-name your@email' before running. 'pages' is the source PDF page count; 'table_anchor' (complex tier) marks the dense financial table the table-focused judge pass windows around.",
+  "inputs": [
+    {
+      "tier": "short",
+      "label": "short_brk_13g_subsidiaries",
+      "doc_type": "schedule_13g_exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526227126/ck0000000000-ex99_a.pdf",
+      "pages": 1,
+      "source": "Berkshire Hathaway Schedule 13G, Exhibit A (relevant subsidiaries / filing-group members)"
+    },
+    {
+      "tier": "mid",
+      "label": "mid_honda_6k_governance",
+      "doc_type": "6k_exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/715153/000119312523157139/d463375dex992.pdf",
+      "pages": 3,
+      "source": "Honda Motor Co. Form 6-K, Exhibit 99.2 (corporate-governance report with a directors/auditors matrix table)"
+    },
+    {
+      "tier": "complex",
+      "label": "complex_aapl_def14a_proxy",
+      "doc_type": "def_14a_proxy",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl_courtesy-pdf.pdf",
+      "pages": 106,
+      "table_anchor": "Summary Compensation Table",
+      "source": "Apple Inc. 2026 DEF 14A proxy (courtesy PDF); dense Summary Compensation Table with multi-column numeric rows"
+    }
+  ]
+}

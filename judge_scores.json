@@ -1,0 +1,362 @@
+[
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "complex_q2_2021_results",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are clearly identified with proper markdown formatting and hierarchical structure. No tables are present in this excerpt, so table accuracy cannot be assessed but formatting appears sound. Text flows logically from date/location through bullet points to CEO quotes with proper sequencing. Content is truncated at 3000 characters with the final sentence incomplete ('although business transient and'), indicating the document parsing cut off before completion.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "complex_q3_2023_results",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 1,
+      "reasoning": "Headings and bold sections are clearly preserved with proper markdown formatting. No financial tables are present in this excerpt to evaluate. Text flows logically from headline bullets through executive quotes in correct sequence. Content is truncated mid-sentence at 3000 character limit, missing substantial portions of the press release.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "long_bytes_development_year",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings are clearly marked with markdown formatting and sections are well-organized. No tables are present in this excerpt, so table accuracy cannot be assessed but parsing appears sound for structural elements. Text flows logically from headline through dateline to body content with proper sequencing. Content is cut off mid-sentence at 3000 characters, indicating truncation of the full press release.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "mid_debt_tender",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 2,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are clearly marked with appropriate markdown formatting. Table structure is partially preserved but has formatting issues with merged cells and line breaks disrupting row continuity (e.g., '5.750% Series EE Notes due 2025' split across rows). Text flows in correct logical sequence without scrambling. Content appears truncated at the end ('via' is incomplete) and the table footer note indicators are present but the full table may be incomplete.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "mid_mgm_partnership",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 1,
+      "reasoning": "Headings and sections are clearly identified with proper markdown formatting and hierarchy. No financial tables are present in this document, so table accuracy is not applicable but marked as fully correct. Text flows in logical sequence from headline through date, location, and body paragraphs without scrambling. Content is truncated at 3000 characters with the final sentence about Marriott Bonvoy members cut off mid-word ('abl'), indicating incomplete extraction of the full press release.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "camelot_pymupdf4llm",
+    "document": "short_dividend",
+    "scores": {
+      "structure_preservation": 2,
+      "table_accuracy": 1,
+      "reading_order": 2,
+      "completeness": 2,
+      "reasoning": "Headings are identified but formatting hierarchy is flattened; the entire press release was incorrectly extracted as a single table rather than structured text with proper table parsing. Text sequence is mostly preserved but lacks logical section breaks; the header image omission and lack of structural organization suggest content loss in document hierarchy interpretation.",
+      "avg": 1.75
+    }
+  },
+  {
+    "parser": "docling",
+    "document": "complex_q2_2021_results",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are clearly identified with proper markdown formatting (##). No financial tables are present in this excerpt to evaluate. Text flows in correct logical sequence from headline through bullet points to CEO quote. Content is truncated at 3000 characters, cutting off mid-sentence in the final paragraph.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "docling",
+    "document": "complex_q3_2023_results",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 1,
+      "reasoning": "Headings and bullet-point sections are clearly identified with proper formatting (##, -, proper hierarchy). No tables are present in this excerpt, so table accuracy cannot be evaluated but structure suggests competent parsing. Text flows logically from headline through bullet points to CEO quote with correct sequence. Content is truncated mid-sentence at 3000 characters ('our development pipel'), significantly cutting off the document and losing material information.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "docling",
+    "document": "long_bytes_development_year",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are correctly identified with proper markdown formatting and hierarchy. No financial tables are present in this excerpt, so table accuracy cannot be penalized. Text flows in correct logical sequence with no scrambling or reordering issues. The excerpt appears truncated at 3000 characters, cutting off mid-sentence in the final section about luxury brands, indicating incomplete content from the original document.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "docling",
+    "document": "mid_debt_tender",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings, subheadings, and document hierarchy are clearly preserved with proper markdown formatting. The financial table is extracted with all rows, columns, and data values intact and properly aligned. Text flows logically from title through announcement details to the structured table without scrambling. Content appears to cut off mid-footnote, truncating the complete explanation of acceptance priorities and other details that would follow in the full document.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "docling",
+    "document": "mid_mgm_partnership",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 1,
+      "reasoning": "Headings and sections are correctly identified with proper markdown formatting. No financial tables are present in this document to evaluate. Text flows in correct logical sequence with no scrambling or reordering issues. Content is truncated mid-sentence at 3000 characters, cutting off the final paragraph about Marriott Bonvoy member benefits.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "docling",
+    "document": "short_dividend",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 3,
+      "reasoning": "Headings are clearly marked with markdown formatting (##) and sections are logically organized. No financial tables are present in this document, so this dimension is not applicable but no errors occurred. Text flows naturally from headline through announcement details to company description and boilerplate without scrambling. All content appears complete including date, dividend amount, key dates, company description, and source attribution with no visible truncation.",
+      "avg": 3.0
+    }
+  },
+  {
+    "parser": "marker",
+    "document": "complex_q2_2021_results",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and bullet points are correctly identified with proper markdown formatting. No tables are present in the excerpt, so this dimension cannot be evaluated but formatting appears sound. Text flows logically from header through bullet points to body paragraphs with no scrambling. Content is truncated at 3000 characters, cutting off mid-sentence in the CEO quote, indicating the full document is not captured.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "marker",
+    "document": "complex_q3_2023_results",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 1,
+      "reasoning": "Headings, bullet points, and sections are clearly identified and properly formatted. No financial tables are present in this excerpt, so this dimension is not applicable but the structure that exists is well-preserved. Text flows logically from headline to body content with proper sequencing and no scrambling. Content is truncated mid-sentence at 3000 characters, cutting off the final quote from the CEO, resulting in incomplete information delivery.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "marker",
+    "document": "long_bytes_development_year",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are clearly identified with proper markdown formatting including main title, date, and subheadings. No tables are present in the provided excerpt, so this dimension is not applicable but no errors detected. Text flows logically in correct sequence from headline through CEO quotes to development details without scrambling. Content appears truncated at 3000 character limit, cutting off mid-sentence at 'Marriott's luxury portfolio of seven brands' preventing full document evaluation.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "marker",
+    "document": "mid_debt_tender",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings, subheadings, and document structure are clearly identified with proper markdown formatting. The financial table is extracted with all rows, columns, and headers intact with correct alignment and data preservation. Text flows logically from title through body paragraphs to the table without any scrambling or out-of-sequence content. Content appears truncated at the footnote section where the text cuts off mid-sentence at '(1) Marriott will accept Notes in accordance with their' and the document preview is limited to 3000 characters, suggesting material content is missing.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "marker",
+    "document": "mid_mgm_partnership",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are clearly identified with proper markdown formatting and hierarchy. No financial tables are present in this document, so this dimension is not applicable but the parser would handle them correctly. Text flows in logical sequence from headline through dateline to body content with no scrambling. The excerpt ends mid-sentence ('The agreement between MGM Resorts and Marriott will also benefit members of both') indicating truncation at the 3000 character limit rather than parser failure.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "marker",
+    "document": "short_dividend",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are correctly identified with proper markdown formatting. No financial tables are present in this document, so table accuracy is not applicable but marked complete. Text flows in correct sequence with no scrambling or reordering issues. Content appears truncated at 3000 characters and the document likely continues beyond the provided excerpt, missing footer information and potential additional details.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "complex_q2_2021_results",
+    "scores": {
+      "structure_preservation": 2,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Structure preservation: Basic sections are identifiable but no explicit heading formatting or hierarchical organization markers are visible in the output. Table accuracy: No financial tables are present in this excerpt to evaluate, scoring default high. Reading order: Text flows logically from headline through key metrics to CEO quote with no apparent scrambling. Completeness: Output is truncated mid-sentence at 3000 characters ('We are seeing more blending of trip purposes, a trend we expect will') and appears to cut off substantial content from the full press release.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "complex_q3_2023_results",
+    "scores": {
+      "structure_preservation": 2,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings are present but not formally marked (e.g., 'MARRIOTT INTERNATIONAL REPORTS...' lacks hierarchy formatting). No tables are present in this excerpt, so accuracy is not applicable but no errors observed. Text flows in logical sequence from headline to date to bullet points to location/PR boilerplate to executive quote. Content is truncated mid-sentence at 3000 characters ('Of our record 557,000-room pipeline, 4') indicating the extraction is incomplete.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "long_bytes_development_year",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and section breaks are clearly identified with proper formatting and hierarchy. No tables are present in the provided excerpt, so this dimension receives full marks by default. Text flows logically from headline through date, opening paragraph, quotes, and detailed content without scrambling. Content is truncated at 3000 characters mid-sentence ('St. Regis opened its 60th hotel worldwid'), indicating incomplete parsing of the full document.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "mid_debt_tender",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are clearly identified with proper hierarchy (title, date, body text, table headers, footnotes). Financial table with 8 columns and 3 data rows is perfectly preserved with all column headers and row data intact and properly aligned. Text flows in correct logical sequence from announcement header through offer details to table to timetable section. Content is truncated at 3000 characters, cutting off mid-word in the timetable section ('deadl' instead of 'deadline'), indicating incomplete extraction of the full document.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "mid_mgm_partnership",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and section breaks are clearly identified with proper hierarchy and logical grouping. No financial tables are present in this press release, so table extraction is not applicable. Text flows in correct chronological and logical sequence with quotes properly attributed. Content is truncated at 3000 characters as indicated by the cut-off mid-sentence ('all MGM Collection with Marriott Bonvoy propert'), missing the conclusion and any additional details that may follow.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "pdfplumber",
+    "document": "short_dividend",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 3,
+      "reasoning": "Document structure is preserved with clear heading and logical section flow. No financial tables present in this press release to evaluate. Text flows in correct chronological order from announcement through company description to boilerplate. All content appears complete with no truncation or missing sections.",
+      "avg": 3.0
+    }
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "complex_q2_2021_results",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are clearly identified with proper markdown formatting and logical hierarchy. No financial tables are present in this excerpt, so table accuracy cannot be evaluated negatively. Text flows in correct chronological and logical sequence with proper bullet points and CEO quote attribution. Content is truncated at 3000 characters as shown by the incomplete final sentence about business transient, preventing full assessment of document completeness.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "complex_q3_2023_results",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 1,
+      "reasoning": "Headings and bold sections are clearly marked with proper markdown formatting and logical hierarchy. No financial tables are present in this excerpt, so accuracy cannot be assessed but structure suggests tables would be preserved correctly. Text flows in proper sequence from headline through key metrics to body content with no scrambling detected. Content is severely truncated at 3000 characters, cutting off mid-sentence in the final paragraph, making the document incomplete.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "long_bytes_development_year",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings are properly formatted with markdown syntax and section hierarchy is preserved. No financial tables present in this section to evaluate. Text flows logically from headline through quotes and metrics without scrambling. Content is truncated at 3000 characters with the final sentence incomplete ('and th'), cutting off mid-thought.",
+      "avg": 2.75
+    }
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "mid_debt_tender",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 2,
+      "reading_order": 3,
+      "completeness": 2,
+      "reasoning": "Headings and sections are clearly identified with proper markdown formatting. Table structure is present but column alignment is problematic with merged cells and the reference treasury dates appearing misaligned in rows. Text flows logically in correct sequence without scrambling. Content appears truncated at the end ('available via' incomplete) and the table continues beyond the shown portion.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "mid_mgm_partnership",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 1,
+      "reasoning": "Headings and sections are clearly identified with proper markdown formatting and hierarchy. No financial tables are present in this document to evaluate. Text flows in correct chronological sequence from headline through body content without scrambling. Content is truncated at 3000 characters with the final sentence incomplete ('will be abl'), cutting off critical information about Marriott Bonvoy member benefits.",
+      "avg": 2.5
+    }
+  },
+  {
+    "parser": "pymupdf4llm",
+    "document": "short_dividend",
+    "scores": {
+      "structure_preservation": 3,
+      "table_accuracy": 3,
+      "reading_order": 3,
+      "completeness": 3,
+      "reasoning": "Headings are clearly marked with ## formatting and logical sections are preserved. No financial tables are present in this document, so table accuracy is not applicable but no errors detected. Text flows in correct sequence from headline through company description to boilerplate language. All content appears complete with no truncation or missing sections, including the date, dividend amount, payment details, and company description.",
+      "avg": 3.0
+    }
+  }
+]
